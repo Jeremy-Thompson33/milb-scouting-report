@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading Fightin Phils scouting reports</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="#">Reading Fightin Phils <span id="season-label"></span></a>
+  <div class="search">
+    <label for="search" class="sr-only">Search for a player</label>
+    <input id="search" type="text" placeholder="Search for a player" autocomplete="off" spellcheck="false"
+      role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list" disabled>
+    <ul id="results" role="listbox" aria-label="Players" hidden></ul>
+  </div>
+</header>
+<main id="view" aria-live="polite"><p class="message">Loading the roster…</p></main>
+
+<!-- Order matters: settings, then data, then calculations, then pages, then the app. -->
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/report.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/trends.js"></script>
+<script src="js/home.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
