@@ -4,6 +4,8 @@ A web tool for baseball scouts. Search for a player and get a one-page scouting 
 their season has trended, and spot who is heating up or cooling off. This first version covers the
 2026 Reading Fightin Phils, the Phillies' Double-A team, using live data from MLB's Stats API.
 
+**[Try the live site](https://jeremy-thompson33.github.io/milb-scouting-report/)**
+
 ![Home page showing the hitters and pitchers trending up and down](docs/home.png)
 
 ## What it does
@@ -23,8 +25,9 @@ game log.
 
 ## Run it
 
-Download the project and open `index.html` in a browser. There is nothing to install, but you need
-an internet connection because the stats load live.
+Use the [live site](https://jeremy-thompson33.github.io/milb-scouting-report/), or download the project
+and open `index.html` in a browser. There is nothing to install, but you need an internet connection
+because the stats load live.
 
 ## How trending is decided
 
